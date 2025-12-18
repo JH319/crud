@@ -4,8 +4,8 @@ public class MemberCreateResponseDto {
 
     private Long id;
 
-    public MemberCreateResponseDto(Long memberId) {
-        this.id = memberId;
+    public MemberCreateResponseDto(Long id) {
+        this.id = id;
     }
 
     public Long getId() {

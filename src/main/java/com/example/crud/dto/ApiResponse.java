@@ -1,7 +1,5 @@
 package com.example.crud.dto;
 
-import com.example.crud.dto.response.MemberCreateResponseDto;
-
 public class ApiResponse<T> {
 
     // 속성

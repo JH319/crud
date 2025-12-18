@@ -6,12 +6,10 @@ public class MemberDetailResponseDto {
     private Long id;
     private String name;
 
-
     // 생성자
-    public MemberDetailResponseDto(Long memberId, String name) {
-        this.id = memberId;
+    public MemberDetailResponseDto(Long id, String name) {
+        this.id = id;
         this.name = name;
-
     }
 
     // 기능
@@ -22,6 +20,4 @@ public class MemberDetailResponseDto {
     public String getName() {
         return name;
     }
-
-
 }
